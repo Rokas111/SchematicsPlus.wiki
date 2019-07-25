@@ -1,4 +1,4 @@
-SchematicsPlus
+**SchematicsPlus**
 
 [Home](https://github.com/Rokas111/SchematicsPlus/wiki)
 
@@ -13,3 +13,10 @@ SchematicsPlus
 [Compatibility](https://github.com/Rokas111/SchematicsPlus/wiki/Compatibility)
 
 [Support](https://github.com/Rokas111/SchematicsPlus/wiki/Support)
+
+**Configs:**
+* [Config](https://github.com/Rokas111/SchematicsPlus/wiki/Config)
+* [Items](https://github.com/Rokas111/SchematicsPlus/wiki/Items)
+* [Schematics](https://github.com/Rokas111/SchematicsPlus/wiki/Schematics-config)
+* [Guis](https://github.com/Rokas111/SchematicsPlus/wiki/Guis-config)
+* [Messages](https://github.com/Rokas111/SchematicsPlus/wiki/Messages)
